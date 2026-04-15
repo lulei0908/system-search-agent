@@ -1,0 +1,7 @@
+agentscope
+agentscope-runtime
+uvicorn[standard]
+fastapi
+httpx
+python-dotenv
+python-multipart
